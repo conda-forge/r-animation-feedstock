@@ -3,7 +3,7 @@
 
 package:
   name: r-animation
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cb4f6fdd4481aefecec14530cc0d3e8e44d50740a1d3d513ae95fcdb900258da
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
